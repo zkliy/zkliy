@@ -1,11 +1,11 @@
-<h1 align="center">Hi there 👋, I'm Kev Lee</h1>
+<h1 align="center">Hi there 👋, I'm Zekai Li</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Java+Backend+%2B+Python+Data+Mining;CS+Student%2C+Passionate+about+Tech+%26+Health;Spring+Boot+%7C+Vue+%7C+ML+Enthusiast" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=PGK-13&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=zkliy&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
@@ -62,9 +62,9 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PGK-13&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=zkliy&show_icons=true&theme=tokyonight" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PGK-13&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zkliy&layout=compact&theme=tokyonight" />
 </p>
 
 ---
@@ -72,7 +72,7 @@
 ## 🔥 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PGK-13&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zkliy&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
@@ -80,7 +80,7 @@
 ## 🗓️ Contribution Calendar
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/PGK-13" alt="GitHub Contribution Chart" />
+  <img src="https://ghchart.rshah.org/zkliy" alt="GitHub Contribution Chart" />
 </p>
 
 ---
